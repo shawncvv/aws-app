@@ -8,11 +8,7 @@ export class GitHubController {
   // 获取GitHub用户信息
   @Get('profile')
   async getProfile() {
-    try {
-      const result = await this.githubService.getUserInfo();
-      return result;
-    } catch (error) {
-      throw error;
-    }
+    const result = await this.githubService.getUserInfo();
+    return result;
   }
 }

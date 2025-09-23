@@ -23,26 +23,64 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+AWS App - A full-stack application with NestJS backend and React frontend.
 
-## Project setup
+### Tech Stack
+- **Backend**: NestJS, TypeScript, Prisma
+- **Frontend**: React, TypeScript, Tailwind CSS, Vite
+- **Database**: PostgreSQL (configured with Prisma)
 
+## Project Setup
+
+### Backend Setup
 ```bash
+# Install backend dependencies
+$ pnpm install
+
+# Setup environment variables
+# Create .env file and add your GITHUB_TOKEN
+```
+
+### Frontend Setup
+```bash
+# Install frontend dependencies
+$ cd frontend
 $ pnpm install
 ```
 
-## Compile and run the project
+## Development
 
+### Option 1: Start both services with one command
 ```bash
-# development
-$ pnpm run start
+# Start both backend and frontend
+$ ./start-dev.sh
+```
 
-# watch mode
+### Option 2: Start services separately
+```bash
+# Terminal 1 - Start backend (watch mode)
 $ pnpm run start:dev
 
-# production mode
-$ pnpm run start:prod
+# Terminal 2 - Start frontend
+$ cd frontend && pnpm dev
 ```
+
+### URLs
+- Backend API: http://localhost:3000
+- Frontend App: http://localhost:5173
+
+## Features
+
+### GitHub Integration
+The app displays GitHub user information using the GitHub API:
+- User profile details
+- Repository statistics
+- Follower/following counts
+- Profile links
+
+## API Endpoints
+
+- `GET /github/profile` - Get GitHub user profile information
 
 ## Run tests
 

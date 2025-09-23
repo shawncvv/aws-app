@@ -20,8 +20,6 @@ export interface GitHubUser {
 export class GitHubService {
   constructor(private configService: ConfigService) {}
   async getUserInfo(): Promise<GitHubUser> {
-    console.log('🔍 [GitHub Service] getUserInfo() called');
-
     const token = this.configService.get<string>('GITHUB_TOKEN');
 
     if (!token) {
